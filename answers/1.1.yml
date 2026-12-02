@@ -3,11 +3,11 @@
 # Guide: https://networkdoodles.com/labs/linux-cli-101/task-1-1/
 
 # Follow along
-home:              # the absolute path of your home folder
-repo:              # the absolute path of the folder a new terminal opens in (the lab's folder)
-os:                # the PRETTY_NAME line of /etc/os-release, without the quotes
-hidden_file:       # the name of the hidden file in files/
+home:              /home/vscode
+repo:              /workspaces/linux-cli-101
+os:                Debian GNU/Linux 12 (bookworm)
+hidden_file:       .lab-notes
 
 # Challenge
-ls_sizes_option:   # the ls option that prints sizes as K, M and G instead of bytes (ls --help)
-logs_folder:       # the absolute path of the folder where Linux keeps its logs
+ls_sizes_option:   -h
+logs_folder:       /var/log
